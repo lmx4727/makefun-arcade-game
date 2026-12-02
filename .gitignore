@@ -1,0 +1,4 @@
+out/
+*.tar.gz
+.venv/
+node_modules/
